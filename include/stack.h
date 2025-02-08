@@ -29,7 +29,7 @@ typedef struct s_stack
 	int				index;
 }	t_stack;
 
-/** @brief	some parser utils ! */
+/* some parser utils */
 int		invalid(char *str);
 char	*join(char *s);
 int		ft_isalldigit(char *s);
@@ -37,7 +37,7 @@ int		fetch(t_stack **stack_a, int target);
 char	*unzero(char *str);
 void	ps_fill_stack(t_stack **stack, char **list);
 
-/** @brief	the parser it self ! */
+/* the parser it self */
 void	ft_parser(t_stack **stack, int ac, char **av);
 
 /* stack utils | functions */
@@ -73,8 +73,5 @@ void	ps_stack_sthree(t_stack **stack_a);
 void	ps_stack_sfive(t_stack **stack_a, t_stack **stack_b);
 void	ps_stack_smore(t_stack **stack_a, t_stack **stack_b);
 void	ps_sort_chunks(t_stack **stack_a, t_stack **stack_b);
-
-/* bonus part related stuff ! */
-void	ps_check_moves(t_stack **stack_a, t_stack **stack_b);
 
 #endif
