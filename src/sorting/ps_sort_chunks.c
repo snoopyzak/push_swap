@@ -24,7 +24,7 @@ static void	candy_crush(
 
 	i = 0;
 	length = ps_stack_length(*stack_a);
-	ps_stack_indexer_v2(stack_a, numbers); // kay indexy each node 3ela 7esab sorted array ig
+	ps_stack_indexer_v2(stack_a, numbers);
 	while (i < length)
 	{
 		if ((*stack_a)->index <= i)
@@ -33,7 +33,7 @@ static void	candy_crush(
 			rb(stack_b);
 			i++;
 		}
-		else if ((*stack_a)->index <= (i + n)) // n hwa nit chunk_size
+		else if ((*stack_a)->index <= (i + n))
 		{
 			ps_stack_push(stack_b, stack_a, 'b');
 			i++;
