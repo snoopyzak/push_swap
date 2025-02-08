@@ -1,7 +1,8 @@
 NAME	=	push_swap
 CC		=	cc
 CFLAGS	=	-Wall -Wextra -Werror -g3
-LIBS	=	lib/libft/libft.a
+LIBS	=	lib/ft_printf/libftprintf.a	\
+			lib/libft/libft.a
 FILES	=	src/moves/push_swap.c							\
 			src/moves/reverse_rotate.c						\
 			src/moves/rotate.c								\
@@ -17,7 +18,7 @@ FILES	=	src/moves/push_swap.c							\
 			src/sorting/ps_stack_sort_3_5.c					\
 			src/stack/ps_stack_append.c						\
 			src/stack/ps_stack_other_opers.c				\
-			src/main.c
+			main.c
 OBJS	=	$(FILES:.c=.o)
 
 all: mklibs $(NAME)
@@ -25,6 +26,7 @@ all: mklibs $(NAME)
 mklibs:
 	@echo "building !"
 	@make -sC lib/libft
+	@make -sC lib/ft_printf
 	@echo "done ...!"
 
 $(NAME): $(OBJS) $(LIBS)
@@ -37,12 +39,14 @@ clean:
 	@rm -rf $(OBJS)
 	@echo "cleaning !"
 	@make -sC lib/libft clean
+	@make -sC lib/ft_printf clean
 	@echo "done ...!"
 
 fclean:
 	@rm -rf $(OBJS) $(NAME)
 	@echo "fully cleaning !"
 	@make -sC lib/libft fclean
+	@make -sC lib/ft_printf fclean
 	@echo "done ...!"
 
 re: fclean all
