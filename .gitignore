@@ -1,0 +1,12 @@
+# build artifacts
+*.o
+*.a
+*.d
+a.out
+*.dSYM/
+push_swap
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
